@@ -12,8 +12,9 @@ third_party {
     day: 28
   }
   identifier {
-    type: "Archive"
-    value: "https://github.com/google/double-conversion/archive/v3.3.1.tar.gz"
-    version: "v3.3.1"
+    type: "Git"
+    value: "https://github.com/google/double-conversion.git"
+    version: "ae0dbfeb9744efd216c95b30555049d75d47116a"
+    closest_version: "v3.3.1"
   }
 }
